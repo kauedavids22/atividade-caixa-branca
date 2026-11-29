@@ -1,0 +1,30 @@
+digraph consultarQuantidade {
+  label="Grafo de fluxo de controle: consultarQuantidade()\nN = 9, E = 12, P = 1, V(G) = 12 - 9 + 2 = 5";
+  labelloc=t; fontname="Arial"; fontsize=14;
+  rankdir=TB; nodesep=0.5; ranksep=0.55;
+  node [fontname="Arial", fontsize=11, style=filled, fillcolor="#DDEBF7", color="#1F4E79"];
+  edge [fontname="Arial", fontsize=10];
+
+  n1 [shape=ellipse, label="1\nquantidade = 0"];
+  n2 [shape=diamond, label="2\nabre arquivo\n(FileReader)"];
+  n3 [shape=diamond, label="3\nwhile ((linha =\nreadLine()) != null)"];
+  n4 [shape=ellipse, label="4\ncolunas =\nlinha.split(\";\")"];
+  n5 [shape=diamond, label="5\ncolunas[0]\n.equals(codigo)?"];
+  n6 [shape=ellipse, label="6\nquantidade =\nparseInt(colunas[1])"];
+  n7 [shape=ellipse, label="7\nbreak"];
+  n8 [shape=ellipse, fillcolor="#FFC7CE", color="#C00000", label="8\ncatch\n(IOException)"];
+  n9 [shape=doublecircle, label="9\nreturn\nquantidade"];
+
+  n1 -> n2;
+  n2 -> n3;
+  n2 -> n8 [style=dashed, color="#C00000", fontcolor="#C00000", label="IOException\n(abrir)"];
+  n3 -> n4 [label="linha != null"];
+  n3 -> n8 [style=dashed, color="#C00000", fontcolor="#C00000", label="IOException\n(readLine)"];
+  n3 -> n9 [label="linha == null\n(fim do arquivo)"];
+  n4 -> n5;
+  n5 -> n6 [label="V"];
+  n5 -> n3 [label="F"];
+  n6 -> n7;
+  n7 -> n9 [label="break"];
+  n8 -> n9;
+}

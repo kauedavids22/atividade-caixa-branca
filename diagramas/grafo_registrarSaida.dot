@@ -1,0 +1,29 @@
+digraph registrarSaida {
+  label="Grafo de fluxo de controle: registrarSaida()\nN = 9, E = 11, P = 1, V(G) = 11 - 9 + 2 = 4";
+  labelloc=t; fontname="Arial"; fontsize=14;
+  rankdir=TB; nodesep=0.6; ranksep=0.55;
+  node [fontname="Arial", fontsize=11, style=filled, fillcolor="#DDEBF7", color="#1F4E79"];
+  edge [fontname="Arial", fontsize=10];
+
+  n1 [shape=ellipse, label="1\ndisponivel =\nconsultarQuantidade(codigo)"];
+  n2 [shape=diamond, label="2\nquantidade <=\ndisponivel?"];
+  n3 [shape=diamond, label="3\nnew FileWriter(\n\"movimentacoes.txt\", true)"];
+  n4 [shape=diamond, label="4\nescrita.write(...)"];
+  n5 [shape=ellipse, label="5\nultimaMovimentacao =\ncodigo"];
+  n6 [shape=ellipse, label="6\nreturn true"];
+  n7 [shape=ellipse, fillcolor="#FFC7CE", color="#C00000", label="7\ncatch\n(IOException)"];
+  n8 [shape=ellipse, label="8\nreturn false"];
+  n9 [shape=doublecircle, label="9\nsaída"];
+
+  n1 -> n2;
+  n2 -> n3 [label="V"];
+  n2 -> n8 [label="F"];
+  n3 -> n4;
+  n3 -> n7 [style=dashed, color="#C00000", fontcolor="#C00000", label="IOException\n(abrir)"];
+  n4 -> n5;
+  n4 -> n7 [style=dashed, color="#C00000", fontcolor="#C00000", label="IOException\n(escrever)"];
+  n5 -> n6;
+  n6 -> n9;
+  n7 -> n8;
+  n8 -> n9;
+}
