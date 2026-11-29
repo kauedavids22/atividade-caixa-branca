@@ -1,0 +1,4 @@
+CASO: CQ08
+RESULTADO_ESPERADO: ArquivoInvalidoException
+RESULTADO_OBSERVADO: ArquivoInvalidoException: estoque.csv, linha 1: faltam colunas (esperado codigo;quantidade).
+SITUACAO: PASSOU

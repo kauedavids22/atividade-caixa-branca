@@ -1,0 +1,25 @@
+Execucao do codigo ORIGINAL - Java 25.0.4.1 - Windows 10
+ID    | Situacao
+------+---------------------------
+CQ01  | PASSOU
+CQ02  | PASSOU
+CQ03  | PASSOU
+CQ04  | PASSOU
+CQ05  | PASSOU
+CQ06  | FALHOU
+CQ07  | NAO EXECUTAVEL no original (requer test double)
+CQ08  | FALHOU
+CQ09  | FALHOU
+CQ10  | PASSOU
+CQ11  | FALHOU
+RS01  | FALHOU
+RS02  | FALHOU
+RS03  | PASSOU
+RS04  | PASSOU
+RS05  | FALHOU
+RS06  | FALHOU
+RS07  | FALHOU
+RS08  | FALHOU
+RS09  | NAO EXECUTAVEL no original (requer test double)
+RS10  | FALHOU
+RS11  | FALHOU

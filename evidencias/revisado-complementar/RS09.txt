@@ -1,0 +1,4 @@
+CASO: RS09
+RESULTADO_ESPERADO: IOException em write; última vazia
+RESULTADO_OBSERVADO: IOException: falha simulada em write; write=true; última=Optional.empty
+SITUACAO: PASSOU

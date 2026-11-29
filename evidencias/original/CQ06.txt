@@ -1,0 +1,6 @@
+CASO: CQ06
+RESULTADO_ESPERADO: Falha sinalizada (excecao ou erro explicito), sem retornar 0 silencioso
+RESULTADO_OBSERVADO: retornou 0 (estoque.csv nao existe)
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe

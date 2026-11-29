@@ -1,0 +1,6 @@
+CASO: CQ08
+RESULTADO_ESPERADO: Erro tratado de forma controlada (sem ArrayIndexOutOfBoundsException nem NumberFormatException vazando do metodo)
+RESULTADO_OBSERVADO: lancou java.lang.ArrayIndexOutOfBoundsException: Index 1 out of bounds for length 1
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe

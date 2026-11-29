@@ -1,0 +1,4 @@
+CASO: CQ07
+RESULTADO_ESPERADO: IOException em readLine
+RESULTADO_OBSERVADO: IOException: falha simulada em readLine
+SITUACAO: PASSOU

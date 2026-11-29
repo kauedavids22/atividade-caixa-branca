@@ -1,0 +1,6 @@
+CASO: CQ09
+RESULTADO_ESPERADO: Erro tratado de forma controlada (sem ArrayIndexOutOfBoundsException nem NumberFormatException vazando do metodo)
+RESULTADO_OBSERVADO: lancou java.lang.NumberFormatException: For input string: "abc"
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe

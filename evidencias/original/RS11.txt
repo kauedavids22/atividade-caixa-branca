@@ -1,0 +1,6 @@
+CASO: RS11
+RESULTADO_ESPERADO: 1a chamada true; 2a chamada false (saldo restante 4)
+RESULTADO_OBSERVADO: 1a chamada retornou true; 2a chamada retornou true
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: 0 bytes, conteudo = []

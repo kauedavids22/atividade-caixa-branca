@@ -1,0 +1,4 @@
+CASO: RS08
+RESULTADO_ESPERADO: IOException; última vazia
+RESULTADO_OBSERVADO: IOException: Is a directory; última=Optional.empty
+SITUACAO: PASSOU

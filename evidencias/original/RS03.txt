@@ -1,0 +1,6 @@
+CASO: RS03
+RESULTADO_ESPERADO: retorna false; nada gravado
+RESULTADO_OBSERVADO: retornou false; movimentacoes.txt = arquivo nao existe
+SITUACAO: PASSOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe

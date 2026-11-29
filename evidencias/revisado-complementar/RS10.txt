@@ -1,0 +1,4 @@
+CASO: RS10
+RESULTADO_ESPERADO: NoSuchFileException; sem arquivo
+RESULTADO_OBSERVADO: NoSuchFileException: /tmp/revisado-RS1016776977508714841851/estoque.csv
+SITUACAO: PASSOU

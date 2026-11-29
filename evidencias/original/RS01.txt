@@ -1,0 +1,6 @@
+CASO: RS01
+RESULTADO_ESPERADO: retorna true; movimentacoes.txt contem A001;3; getUltimaMovimentacao() = A001
+RESULTADO_OBSERVADO: retornou true; movimentacoes.txt (lido na mesma JVM) = []; getUltimaMovimentacao() = A001
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: 0 bytes, conteudo = []

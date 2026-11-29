@@ -1,0 +1,6 @@
+CASO: CQ01
+RESULTADO_ESPERADO: retorna 10
+RESULTADO_OBSERVADO: retornou 10
+SITUACAO: PASSOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe

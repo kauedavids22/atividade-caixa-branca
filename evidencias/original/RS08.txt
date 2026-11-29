@@ -1,0 +1,6 @@
+CASO: RS08
+RESULTADO_ESPERADO: Falha de I/O sinalizada (excecao), distinguivel de saldo insuficiente
+RESULTADO_OBSERVADO: retornou false (movimentacoes.txt e uma pasta)
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: e uma pasta

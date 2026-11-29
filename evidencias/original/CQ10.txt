@@ -1,0 +1,6 @@
+CASO: CQ10
+RESULTADO_ESPERADO: retorna 10 (linha malformada que nao coincide e ignorada)
+RESULTADO_OBSERVADO: retornou 10
+SITUACAO: PASSOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe

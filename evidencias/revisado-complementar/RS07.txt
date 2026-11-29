@@ -1,0 +1,4 @@
+CASO: RS07
+RESULTADO_ESPERADO: IllegalArgumentException; sem arquivo
+RESULTADO_OBSERVADO: IllegalArgumentException: O código não pode ser nulo nem vazio.; sem arquivo=true
+SITUACAO: PASSOU

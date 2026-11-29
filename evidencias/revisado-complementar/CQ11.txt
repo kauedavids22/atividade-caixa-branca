@@ -1,0 +1,4 @@
+CASO: CQ11
+RESULTADO_ESPERADO: IllegalArgumentException
+RESULTADO_OBSERVADO: IllegalArgumentException: O código não pode ser nulo nem vazio.
+SITUACAO: PASSOU

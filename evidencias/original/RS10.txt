@@ -1,0 +1,6 @@
+CASO: RS10
+RESULTADO_ESPERADO: Erro de leitura sinalizado (excecao), distinguivel de saldo insuficiente
+RESULTADO_OBSERVADO: retornou false (estoque.csv nao existe)
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe

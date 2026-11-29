@@ -1,0 +1,4 @@
+CASO: RS05
+RESULTADO_ESPERADO: IllegalArgumentException; sem arquivo
+RESULTADO_OBSERVADO: IllegalArgumentException: A quantidade deve ser maior que zero: 0; sem arquivo=true
+SITUACAO: PASSOU

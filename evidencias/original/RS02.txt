@@ -1,0 +1,6 @@
+CASO: RS02
+RESULTADO_ESPERADO: retorna true; movimentacoes.txt contem A001;10
+RESULTADO_OBSERVADO: retornou true; movimentacoes.txt (lido na mesma JVM) = []
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: 0 bytes, conteudo = []

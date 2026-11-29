@@ -1,0 +1,6 @@
+CASO: RS07
+RESULTADO_ESPERADO: Entrada invalida rejeitada (retorno false ou excecao)
+RESULTADO_OBSERVADO: retornou true
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: 0 bytes, conteudo = []

@@ -1,0 +1,4 @@
+CASO: CQ09
+RESULTADO_ESPERADO: ArquivoInvalidoException
+RESULTADO_OBSERVADO: ArquivoInvalidoException: estoque.csv, linha 1: quantidade não numérica: 'abc'.
+SITUACAO: PASSOU

@@ -1,0 +1,6 @@
+CASO: RS09
+RESULTADO_ESPERADO: Falha de escrita sinalizada
+RESULTADO_OBSERVADO: nao executado
+SITUACAO: NAO EXECUTAVEL no original (requer test double)
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe

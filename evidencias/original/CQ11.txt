@@ -1,0 +1,6 @@
+CASO: CQ11
+RESULTADO_ESPERADO: Entrada nula rejeitada (excecao ou erro explicito)
+RESULTADO_OBSERVADO: retornou 0
+SITUACAO: FALHOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe

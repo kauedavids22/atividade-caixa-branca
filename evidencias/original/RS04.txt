@@ -1,0 +1,6 @@
+CASO: RS04
+RESULTADO_ESPERADO: retorna false
+RESULTADO_OBSERVADO: retornou false
+SITUACAO: PASSOU
+--- Estado apos o termino da JVM ---
+movimentacoes.txt: nao existe
